@@ -1,0 +1,8 @@
+fastapi==0.102.0
+uvicorn[standard]==0.23.0
+httpx==1.2.4
+SQLAlchemy==2.0.21
+asyncpg==1.0.2
+pydantic-settings==2.1.1
+pytest==8.0.1
+pytest-asyncio==0.22.0
